@@ -137,14 +137,6 @@ To every 18-year-old who is told they are too young, or don't have the right deg
 
 ---
 
-## Build Log
-
-| # | Target Product | Open-Source Alternative | Status | Time Taken | Repo |
-|---|---|---|---|---|---|
-| 01 | https://wisprflow.ai/  | Speed Speak | In progress | - | - |
-
----
-
 ## Support MISSION2COOK
 
 If you believe builders should not be stopped by closed doors, support the mission.
